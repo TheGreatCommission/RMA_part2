@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapid Mathematics Assessment (Grades 7-10) - Part II</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    
+    <script>
+      MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']]
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Rapid Mathematics Assessment for Grades 7 to 10 (Part II)</h1>
+    </header>
+    
+    <section id="student-info">
+        <div class="input-group">
+            <label for="student-name">Full Name:</label>
+            <input type="text" id="student-name" placeholder="Enter your full name" required>
+        </div>
+        <div class="input-group">
+            <label for="student-section">Section:</label>
+            <input type="text" id="student-section" placeholder="e.g., 7-A" required>
+        </div>
+    </section>
+
+    <div class="main-layout">
+        
+        <aside id="reference-panel">
+            <div id="assessment-meta">
+                <div class="timer">Time Remaining: <span id="time-left">40:00</span></div>
+                
+                <div class="formula-box" style="margin-bottom: 20px;">
+                    <h3>Helpful Formulas</h3>
+                    <ul>
+                        <li>Perimeter of a triangle: P = a + b + c</li>
+                        <li>Area of a triangle: A = &frac12; &times; base &times; height</li>
+                        <li>Circumference of a circle: C = 2&pi;r</li>
+                        <li>Area of a circle: A = &pi;r<sup>2</sup></li>
+                        <li>Volume of a cylinder: V = (area of the base) &times; height</li>
+                    </ul>
+                </div>
+
+                <div id="box-2-reference" class="formula-box" style="border-left-color: #e67e22;">
+                    <h3>Reference: Box 2</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 15px;">Let $a$ represent the number in the first blank space, and $b$ represent the number in the second blank space.</p>
+                    
+                    <div style="border: 2px solid #333; padding: 15px; text-align: center; background-color: #fff;">
+                        <strong style="display: block; margin-bottom: 10px;">Box 2</strong>
+                        <p style="font-size: 1.1rem; font-weight: bold; margin: 0;">17 + ______ = ______ + 3</p>
+                    </div>
+                    
+                    <p style="text-align: center; font-size: 0.85rem; color: #666; font-style: italic; margin-top: 10px;">(Use this box for Questions 31 and 32)</p>
+                </div>
+                <div id="figure-5-reference" class="formula-box" style="border-left-color: #9b59b6; margin-bottom: 20px;">
+                    <h3>Reference: Figure 5</h3>
+                    <div style="text-align: center; margin: 15px 0;">
+                        <img src="figure5.png" alt="Figure 5" style="max-width: 100%; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <p style="text-align: center; font-size: 0.85rem; color: #666; font-style: italic; margin-top: 10px;">(Use this figure for Questions 34 to 37)</p>
+                </div>
+                <div id="figure-6-reference" class="formula-box" style="border-left-color: #27ae60; margin-bottom: 20px;">
+                    <h3>Reference: Figure 6</h3>
+                    <div style="text-align: center; margin: 15px 0;">
+                        <img src="figure6.png" alt="Figure 6" style="max-width: 100%; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <p style="text-align: center; font-size: 0.85rem; color: #666; font-style: italic; margin-top: 10px;">(Use this figure for Questions 38 to 40)</p>
+                </div>
+                <div id="figure-7-reference" class="formula-box" style="border-left-color: #2980b9; margin-bottom: 20px;">
+                    <h3>Reference: Figure 7</h3>
+                    <div style="text-align: center; margin: 15px 0;">
+                        <img src="figure7.png" alt="Figure 7" style="max-width: 100%; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <p style="text-align: center; font-size: 0.85rem; color: #666; font-style: italic; margin-top: 10px;">(Use this figure for Questions 41 to 43)</p>
+                </div>
+                <div id="figure-8-reference" class="formula-box" style="border-left-color: #e74c3c; margin-bottom: 20px;">
+                    <h3>Reference: Figure 8</h3>
+                    <div style="text-align: center; margin: 15px 0;">
+                        <img src="figure8.png" alt="Figure 8" style="max-width: 100%; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <p style="text-align: center; font-size: 0.85rem; color: #666; font-style: italic; margin-top: 10px;">(Use this figure for Question 44)</p>
+                </div>
+
+                <div id="figure-9-reference" class="formula-box" style="border-left-color: #1abc9c; margin-bottom: 20px;">
+                    <h3>Reference: Figure 9</h3>
+                    <div style="text-align: center; margin: 15px 0;">
+                        <img src="figure9.png" alt="Figure 9" style="max-width: 100%; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <p style="text-align: center; font-size: 0.85rem; color: #666; font-style: italic; margin-top: 10px;">(Use this figure for Question 45)</p>
+                </div>
+                <div id="figure-10-reference" class="formula-box" style="border-left-color: #34495e; margin-bottom: 20px;">
+                    <h3>Reference: Figure 10</h3>
+                    <div style="text-align: center; margin: 15px 0;">
+                        <img src="figure10.png" alt="Figure 10" style="max-width: 100%; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <p style="text-align: center; font-size: 0.85rem; color: #666; font-style: italic; margin-top: 10px;">(Use this figure for Questions 46 and 47)</p>
+                </div>
+            </div>
+        </aside>
+
+        <main id="quiz-container">
+            <form id="quiz-form">
+                
+                <div id="questions-part1"></div>
+
+                <div id="questions-part2"></div>
+
+                <button type="submit" id="submit-btn" style="margin-top: 30px;">Submit Assessment</button>
+            </form>
+        </main>
+        
+    </div>
+
+    <footer class="creator-footer">
+        <p>© 2026 <strong>APPgeroMetrics</strong></p>
+        <p class="brand">CREATOR: GERO VALENCIA</p>
+    </footer>
+
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="zoomed-img">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
